@@ -1,0 +1,13 @@
+# Never commit Google / Gemini credentials
+wp-content/plugins/calcatools-ai-seo/includes/google_oauth.json
+wp-content/plugins/calcatools-ai-seo/includes/gsc_service_key.json
+**/gsc_service_key.json
+**/*service*key*.json
+**/client_secret*.json
+*.pem
+
+# OS / editor
+.DS_Store
+*.log
+*.bak
+*.pre-session*
